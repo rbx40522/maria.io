@@ -1,0 +1,7 @@
+# Die Seiten selbst bleiben für Crawler lesbar, damit sie das "noindex" sehen.
+User-agent: *
+Disallow:
+
+# Fotos nicht in der Bildersuche
+User-agent: Googlebot-Image
+Disallow: /

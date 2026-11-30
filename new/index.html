@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Suchmaschinen sollen die Seite nicht aufnehmen. Zum Freigeben diese Zeile
+       entfernen, ebenso robots.txt, .htaccess und _headers. -->
+  <meta name="robots" content="noindex, nofollow, noimageindex">
+  <title>Maria Ebbinghaus</title>
+  <meta name="description" content="Maria Ebbinghaus – künstlerische Arbeiten: Videoinstallationen, performative Installationen und Rechercheprojekte.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!--
+    Startseite nach der Website-Skizze.
+    Position jedes Elements: --x / --y / --w in den Maßen der Skizze (Seitenbreite 1700.79).
+    Bei Texten ist --y die Mitte der Zeile, bei Bildern die Oberkante.
+    data-open="…" öffnet das Fenster (<dialog>) mit derselben id.
+  -->
+  <main class="canvas">
+    <h1 class="name label" style="--x:36; --y:69">
+      <button type="button" data-open="bio" aria-haspopup="dialog">Maria Ebbinghaus</button>
+    </h1>
+
+    <section class="project" aria-label="Das Dorf, das rückwärts läuft">
+      <h2 class="label" style="--x:238; --y:616"><button type="button" data-open="rueckwaerts" aria-haspopup="dialog">RÜCKWÄRTS</button></h2>
+      <button type="button" class="shot right" data-open="rueckwaerts" aria-haspopup="dialog" style="--x:928; --y:317; --w:524; --h:296">
+        <img src="img/rueckwaerts-1.jpg" width="1200" height="675" alt="Drei Menschen gehen über eine Wiese auf einen Waldrand zu">
+      </button>
+      <button type="button" class="shot far-right" data-open="rueckwaerts" aria-haspopup="dialog" style="--x:1042; --y:691; --w:524; --h:294">
+        <img src="img/rueckwaerts-2.jpg" width="1200" height="675" alt="Eine Person geht an einer Hecke entlang durch hohes Gras">
+      </button>
+    </section>
+
+    <section class="project" aria-label="Amphibische Pfade">
+      <h2 class="label" style="--x:730; --y:1499"><button type="button" data-open="amphibisch" aria-haspopup="dialog">Amphibische Pfade</button></h2>
+      <button type="button" class="shot left" data-open="amphibisch" aria-haspopup="dialog" style="--x:127; --y:1411; --w:523; --h:341">
+        <img src="img/amphibisch-1.jpg" width="1200" height="801" loading="lazy" alt="Ausstellungsraum mit Videoprojektion, Gemälden und einer Sitzbank">
+      </button>
+      <button type="button" class="shot right" data-open="amphibisch" aria-haspopup="dialog" style="--x:671; --y:1573; --w:523; --h:292">
+        <img src="img/amphibisch-2.jpg" width="1200" height="675" loading="lazy" alt="Eine Hand zeigt auf ein Diagramm auf einem Laptopbildschirm">
+      </button>
+    </section>
+
+    <section class="project" aria-label="Eisen">
+      <h2 class="label" style="--x:227; --y:2617"><button type="button" data-open="eisen" aria-haspopup="dialog">EISEN</button></h2>
+      <button type="button" class="shot right" data-open="eisen" aria-haspopup="dialog" style="--x:731; --y:2459; --w:523; --h:341">
+        <img src="img/eisen-1.jpg" width="1200" height="800" loading="lazy" alt="Hände greifen nach Eisenerz auf einem beleuchteten Tisch">
+      </button>
+      <button type="button" class="shot left" data-open="eisen" aria-haspopup="dialog" style="--x:357; --y:2829; --w:523; --h:349">
+        <img src="img/eisen-2.jpg" width="1200" height="800" loading="lazy" alt="Ein Mann schüttet Eisenerz aus einem Eimer auf einen Tisch">
+      </button>
+    </section>
+
+    <section class="project" aria-label="Über das Gehirn">
+      <h2 class="label" style="--x:760; --y:3675"><button type="button" data-open="gehirn" aria-haspopup="dialog">Über das Gehirn</button></h2>
+      <button type="button" class="shot left" data-open="gehirn" aria-haspopup="dialog" style="--x:175; --y:3727; --w:523; --h:341">
+        <img src="img/gehirn-1.jpg" width="1200" height="801" loading="lazy" alt="Zwei Performer auf einer kleinen Bühne, einer hält ein Kugelspiel">
+      </button>
+      <button type="button" class="shot right" data-open="gehirn" aria-haspopup="dialog" style="--x:737; --y:3899; --w:523; --h:295">
+        <img src="img/gehirn-2.jpg" width="1200" height="675" loading="lazy" alt="Rohrpostanlage mit gebogenen durchsichtigen Röhren">
+      </button>
+    </section>
+
+    <section class="project" aria-label="Jagd">
+      <h2 class="label" style="--x:270; --y:4901"><button type="button" data-open="jagd" aria-haspopup="dialog">JAGD</button></h2>
+      <button type="button" class="shot far-right" data-open="jagd" aria-haspopup="dialog" style="--x:907; --y:4739; --w:519; --h:343">
+        <img src="img/jagd-1.jpg" width="1551" height="1026" loading="lazy" alt="Schwarzweißes Luftbild eines Waldes mit eingezeichneten Wegen und Zeitangaben">
+      </button>
+    </section>
+  </main>
+
+  <!-- ===================== Fenster ===================== -->
+
+  <dialog id="bio" aria-labelledby="bio-titel">
+    <div class="window">
+      <div class="bar"><button type="button" class="close" aria-label="Fenster schließen">×</button></div>
+      <h2 id="bio-titel">Maria Ebbinghaus</h2>
+
+      <p>1986 in Augsburg geboren, lebt in Geltendorf. Als Künstlerin arbeitet sie mit dokumentarischen Videos, Installationen und Performances, in interdisziplinärer Zusammenarbeit mit Künstler*innen, Wissenschaftler*innen und Designer*innen. Ihre Projekte waren unter anderem in den Museen Böttcherstraße Bremen, im n.b.k. Berlin, am Theater Rampe Stuttgart und im Pavillon des ZKM Karlsruhe zu sehen.</p>
+
+      <p>Nach einem Architekturstudium an der TU München studierte sie Szenografie und Ausstellungsdesign an der Staatlichen Hochschule für Gestaltung Karlsruhe, mit den Nebenfächern Medienphilosophie und Kommunikationsdesign (Diplom 2015). Als Bühnenbildassistentin arbeitete sie unter anderem für Rimini Protokoll sowie für Susanne Kennedy und Markus Selg.</p>
+
+      <p>Von 2016 bis 2018 war sie akademische Mitarbeiterin im Fachgebiet Bildende Kunst am Karlsruher Institut für Technologie (KIT), von 2019 bis 2022 freie Mitarbeiterin als Ausstellungsdesignerin im Studio Schroeder Rauch in Berlin und von 2023 bis 2025 Pressereferentin am Bayerischen Landesamt für Denkmalpflege in München.</p>
+
+      <h3>Stipendien und Auszeichnungen</h3>
+      <dl>
+        <dt>2022</dt><dd>Feature zu <em>Amphibische Pfade</em>, C/O Berlin Zeitung, C/O Berlin Talent Award, mit Alina Schmuch</dd>
+        <dt>2021</dt><dd>Videokunst Förderpreis Bremen, mit Alina Schmuch</dd>
+        <dt>2018</dt><dd>Shortlist für das Karl Schmidt-Rottluff Stipendium</dd>
+        <dt>2017</dt><dd>Stipendium der Kunststiftung Baden-Württemberg</dd>
+        <dt>2016</dt><dd>Gunther-Schroff-Stipendium am ZKM Karlsruhe; Nominierung für das Karlsruher Kulturstipendium</dd>
+      </dl>
+
+      <p class="contact"><a href="mailto:maria_ebbinghaus@web.de">maria_ebbinghaus@web.de</a></p>
+    </div>
+  </dialog>
+
+  <dialog id="rueckwaerts" aria-labelledby="rueckwaerts-titel">
+    <div class="window">
+      <div class="bar"><button type="button" class="close" aria-label="Fenster schließen">×</button></div>
+      <h2 id="rueckwaerts-titel">Das Dorf, das rückwärts läuft</h2>
+      <p class="meta">Rechercheprojekt<br>2026</p>
+
+      <p>Eines Tages treffe ich beim Spaziergang in meinem Dorf eine Frau, die rückwärts läuft. Das interessiert mich, ich probiere es selbst aus und begebe mich auf die Suche nach der Frau. Währenddessen erfahre ich von zwei weiteren Menschen im Dorf, die rückwärts spazieren gehen. Wie viele gibt es noch? Eine Freundin von mir beginnt ebenfalls, rückwärts zu gehen. Um mehr darüber herauszufinden, bitte ich weitere Dorfbewohner*innen, mit mir rückwärts zu laufen, und befrage sie zu ihren Wahrnehmungen.</p>
+
+      <p>Das entstandene Video ist Teil meines Rechercheprozesses rund um das Rückwärtslaufen, keine abgeschlossene Arbeit. Ich möchte diese Art des Gehens weiter erforschen, beispielsweise durch Interviews mit Forscher*innen, die sich mit dem Laufen beschäftigen, und durch weitere Übungen im Rückwärtsgehen. Außerdem bin ich weiter auf der Suche nach den Menschen im Dorf, die rückwärts laufen.</p>
+
+      <p>Vorstellbar ist, dass aus meiner Recherche eine Mehrkanal-Videoinstallation auf dem Feld entsteht, zu der hoffentlich viele Dorfbewohner*innen rückwärts laufend kommen oder wieder nach Hause gehen. Außerdem kann ich mir vorstellen, die Jugendtheater-Gruppe in Geltendorf in mein Projekt einzubinden und eine Performance mit den Jugendlichen zu entwickeln.</p>
+
+      <div class="credits">
+        <p>Läufer*innen: Claude, Lissy und Franz, Uschi, Katharina, Ellie und Sami (Imas)</p>
+      </div>
+
+      <ul class="thumbs" aria-label="Abbildungen">
+        <li><a href="img/galerie/rueckwaerts-01.jpg" data-caption="Videostill"><img src="img/thumbs/rueckwaerts-01.jpg" width="360" height="240" loading="lazy" alt="Drei Menschen gehen über eine Wiese auf einen Waldrand zu"></a></li>
+        <li><a href="img/galerie/rueckwaerts-02.jpg" data-caption="Videostill"><img src="img/thumbs/rueckwaerts-02.jpg" width="360" height="240" loading="lazy" alt="Eine Person geht an einer Hecke entlang durch hohes Gras"></a></li>
+        <li><a href="img/galerie/rueckwaerts-03.jpg" data-caption="Videostill"><img src="img/thumbs/rueckwaerts-03.jpg" width="360" height="240" loading="lazy" alt="Eine Person geht dicht an der Kamera vorbei über einen Acker"></a></li>
+        <li><a href="img/galerie/rueckwaerts-04.jpg" data-caption="Skizze zu meiner Wahrnehmungsverschiebung nach etwa 20 Minuten Rückwärtslaufen – ich fühle mich, als würde ich vorwärts gehen und hätte mein Gesicht am Hinterkopf"><img src="img/thumbs/rueckwaerts-04.jpg" width="360" height="240" loading="lazy" alt="Handgezeichnete Skizze mit mehreren Figuren und Notizen"></a></li>
+      </ul>
+      <p class="credits">Videostills, Skizze</p>
+    </div>
+  </dialog>
+
+  <dialog id="amphibisch" aria-labelledby="amphibisch-titel">
+    <div class="window">
+      <div class="bar"><button type="button" class="close" aria-label="Fenster schließen">×</button></div>
+      <h2 id="amphibisch-titel">Amphibische Pfade</h2>
+      <p class="meta">Videoinstallation<br>Maria Ebbinghaus und Alina Schmuch<br>Museen Böttcherstraße Bremen, 2022, n.b.k. Berlin, 2023</p>
+
+      <p>In dem Film <em>Amphibische Pfade</em> geben wir Einblick in wissenschaftliche und persönliche Perspektiven auf den Hochwasserschutz in Küstengebieten. Dabei lassen wir Klimatolog*innen zu Wort kommen, begleiten die halbjährliche Inspektion der Deiche in Bremen, zeigen skulptural anmutende Betonblöcke, deren besondere Form neuen Wellenbelastung standhalten soll.</p>
+
+      <p>Doch allen Berechnungen zum Trotz bleibt die Zukunft, die vor uns liegt, unkontrollierbar. Während von vorgelagerten Inseln, Sandaufschüttungen und Wellenmodellen die Rede ist, entsteht kein Bild einer Zukunft. Die Kamera fährt beobachtend, auf Abstand, die Deich- und Küstenlandschaften ab, fast so, als würde es sich um ein Science-Fiction Szenario handeln. Zwei Synchronschwimmerinnen, deren Körper dafür trainiert werden, zu einem exakten Takt das Wasser zu durchtanzen, machen den Kampf gegen das Wasser erfahrbar. Die technologischen Maßnahmen des Hochwasserschutzes sind reaktiv und halten das ansteigende Wasser nicht auf. So müssen die strukturellen Antworten auf die konkrete Bedrohungslage immer wieder erweitert und angepasst werden. In unserem Film machen wir die Prozesse sichtbar, die hinter den allgegenwärtigen Bildern der Klimakatastrophe ablaufen.</p>
+
+      <p>Die Arbeit wurde im Dialog mit ausgewählten Bildern von Paula Modersohn-Becker gezeigt.</p>
+
+      <div class="credits">
+        <p>Konzept und Recherche: Maria Ebbinghaus, Alina Schmuch. Kamera und Schnitt: Alina Schmuch. Ton: Maria Ebbinghaus, Jan Kieswetter. Tonmischung: Jochen Jezussek. Übersetzung: Subtext Berlin.</p>
+      </div>
+
+      <ul class="thumbs" aria-label="Abbildungen">
+        <li><a href="img/galerie/amphibisch-01.jpg" data-caption="Ausstellungsansicht, Museen Böttcherstraße Bremen. Foto: Alina Schmuch"><img src="img/thumbs/amphibisch-01.jpg" width="360" height="240" loading="lazy" alt="Ausstellungsraum mit Videoprojektion, Gemälden und einer Sitzbank"></a></li>
+        <li><a href="img/galerie/amphibisch-02.jpg" data-caption="Ausstellungsansicht, Museen Böttcherstraße Bremen. Foto: Alina Schmuch"><img src="img/thumbs/amphibisch-02.jpg" width="360" height="240" loading="lazy" alt="Bildschirm und gerahmtes Gemälde an einer dunklen Wand"></a></li>
+        <li><a href="img/galerie/amphibisch-03.jpg" data-caption="Ausstellungsansicht, Museen Böttcherstraße Bremen. Foto: Alina Schmuch"><img src="img/thumbs/amphibisch-03.jpg" width="360" height="240" loading="lazy" alt="Große Projektion eines Schwimmbeckens in einem dunklen Raum"></a></li>
+        <li><a href="img/galerie/amphibisch-04.jpg" data-caption="Videostill: Jährliche Testschließung des Sturmflut-Sperrwerks Maeslantkering, Rotterdam, NL"><img src="img/thumbs/amphibisch-04.jpg" width="360" height="240" loading="lazy" alt="Blick aus einem Raum auf die Stahlkonstruktion eines Sperrwerks"></a></li>
+        <li><a href="img/galerie/amphibisch-05.jpg" data-caption="Videostill: Klimawissenschaftlerin Dr. Marjolijn Haasnoot, Deltares, Institut für angewandte Forschung im Bereich Wasser und Boden, NL"><img src="img/thumbs/amphibisch-05.jpg" width="360" height="240" loading="lazy" alt="Eine Hand zeigt auf ein Diagramm auf einem Laptopbildschirm"></a></li>
+        <li><a href="img/galerie/amphibisch-06.jpg" data-caption="Videostill: Wellenmodell mit sogenannten Levvel-Blocs, Erneuerung der Befestigung des Afsluitdijk, Den Oever, NL"><img src="img/thumbs/amphibisch-06.jpg" width="360" height="240" loading="lazy" alt="Wellenmodell in einem Wasserbecken aus Glas"></a></li>
+        <li><a href="img/galerie/amphibisch-07.jpg" data-caption="Videostill: Jährliche Deichschau des Bremischen Deichverbands am linken Weserufer, Bremen"><img src="img/thumbs/amphibisch-07.jpg" width="360" height="240" loading="lazy" alt="Menschen gehen auf einem Deich am Fluss entlang"></a></li>
+        <li><a href="img/galerie/amphibisch-08.jpg" data-caption=""><img src="img/thumbs/amphibisch-08.jpg" width="360" height="240" loading="lazy" alt="Ein Lastwagen fährt auf einem Deich mit Betonblöcken am Meer"></a></li>
+      </ul>
+      <p class="credits">Fotos: Alina Schmuch, Videostills</p>
+    </div>
+  </dialog>
+
+  <dialog id="eisen" aria-labelledby="eisen-titel">
+    <div class="window">
+      <div class="bar"><button type="button" class="close" aria-label="Fenster schließen">×</button></div>
+      <h2 id="eisen-titel">Eisen</h2>
+      <p class="meta">Performative Installation<br>Theater Rampe Stuttgart, 2018</p>
+
+      <p>In der Videoinstallation performen ein Stahlarbeiter, eine Molekularbiologin und ein Kernphysiker zu den Klängen von John Cage. Dokumentarische Videos zeigen Aufnahmen aus dem Inneren eines Hochofens, dem Teilchenbeschleuniger der GSI in Darmstadt, in dem aus Eisenatomen neue Elemente hergestellt werden, und die Eisenskulptur- und Modelleisenbahnsammlung eines an Eisen-Überladung erkrankten Mannes. In Live-Auftritten performen die Biologin, der Stahlarbeiter und der Kernphysiker mit Eisen in unterschiedlichen Formen und tragen Schöpfungsmythen aus verschiedenen Kulturen vor.</p>
+
+      <p>Die poetische Videoinstallation verdeutlicht auf sinnliche und informative Weise die Verbundenheit zwischen scheinbar weit voneinander entfernten Räumen und Körpern, indem sie dem Element Eisen wie einem roten Faden durch Galaxien, industrielle Anlagen und menschliche Blutkreisläufe folgt. Sie zeigt, dass es auf elementarer Ebene keinen Unterschied gibt zwischen dem Eisen in unserem Blut, dem Eisen, das in Sternen entsteht und dem Eisen, das im Stahlwerk verarbeitet wird. Wir sind Teil eines Kreislaufs, beeinflussen ihn, und gehen schließlich selbst wieder darin auf.</p>
+
+      <div class="credits">
+        <p>Mit: Olaf Hrziwnak, Mitarbeiter im Hochofenbetrieb ThyssenKrupp. Dr. Martina Muckenthaler, Biologin am Uniklinikum Heidelberg. Dr. Michael Block, Kernphysiker am GSI Helmholtz-Zentrum. Dr. Mario Trieloff, Geo- und Kosmochemiker am Uniklinikum Heidelberg.</p>
+        <p>Konzept und Recherche: Maria Ebbinghaus. Kamera: Maria Ebbinghaus, Friedrich Rackwitz. Schnitt: Friedrich Rackwitz, Rodrik Biersteker. Displays: Martha Schwindling. Grafik: Jonas Fechner.</p>
+      </div>
+
+      <ul class="thumbs" aria-label="Abbildungen">
+        <li><a href="img/galerie/eisen-01.jpg" data-caption="Installationsansicht. Foto: Alina Schmuch"><img src="img/thumbs/eisen-01.jpg" width="360" height="240" loading="lazy" alt="Publikum steht vor einer Videoprojektion"></a></li>
+        <li><a href="img/galerie/eisen-02.jpg" data-caption="Der Kernphysiker, die Molekularbiologin und der Stahlarbeiter mit Eisen in unterschiedlichen Formen. Foto: Alina Schmuch"><img src="img/thumbs/eisen-02.jpg" width="360" height="240" loading="lazy" alt="Performerinnen und Performer an Holztischen"></a></li>
+        <li><a href="img/galerie/eisen-03.jpg" data-caption="Der Stahlarbeiter Olaf Hrziwnak performt mit Eisenerz. Foto: Alina Schmuch"><img src="img/thumbs/eisen-03.jpg" width="360" height="240" loading="lazy" alt="Ein Mann schüttet Eisenerz aus einem Eimer auf einen Tisch"></a></li>
+        <li><a href="img/galerie/eisen-04.jpg" data-caption="Der Kernphysiker Michael Block liest aus einem Schöpfungsmythos des Rigveda. Foto: Alina Schmuch"><img src="img/thumbs/eisen-04.jpg" width="360" height="240" loading="lazy" alt="Ein Mann liest auf einem Podest aus einem Buch"></a></li>
+        <li><a href="img/galerie/eisen-05.jpg" data-caption="Besucher*innen im Gespräch mit dem Stahlarbeiter Olaf Hrziwnak. Foto: Alina Schmuch"><img src="img/thumbs/eisen-05.jpg" width="360" height="240" loading="lazy" alt="Eine Gruppe betrachtet gemeinsam ein Stück Erz"></a></li>
+        <li><a href="img/galerie/eisen-06.jpg" data-caption="Besucher*innen greifen nach dem Eisenerz. Foto: Alina Schmuch"><img src="img/thumbs/eisen-06.jpg" width="360" height="240" loading="lazy" alt="Hände greifen nach Eisenerz auf einem beleuchteten Tisch"></a></li>
+        <li><a href="img/galerie/eisen-07.jpg" data-caption="Besucher*innen betrachten das Eisen unter dem Mikroskop, das die Biologin einer Blutprobe mithilfe eines Magneten entzog. Foto: Alina Schmuch"><img src="img/thumbs/eisen-07.jpg" width="360" height="240" loading="lazy" alt="Besucher am Mikroskop"></a></li>
+        <li><a href="img/galerie/eisen-08.jpg" data-caption="Videostill: Beam Pipe im Teilchenbeschleuniger, GSI Helmholtzzentrum für Schwerionenforschung, Darmstadt"><img src="img/thumbs/eisen-08.jpg" width="360" height="240" loading="lazy" alt="Lange violette Röhre eines Teilchenbeschleunigers"></a></li>
+        <li><a href="img/galerie/eisen-09.jpg" data-caption="Videostill: Im Teilchenbeschleuniger können neue Elemente künstlich hergestellt werden"><img src="img/thumbs/eisen-09.jpg" width="360" height="240" loading="lazy" alt="Schild mit den Namen neu entdeckter Elemente"></a></li>
+        <li><a href="img/galerie/eisen-11.jpg" data-caption="Videostill: Rohstoffe wie Eisenerz und Kohle werden auf großen Schiffen über den Rhein zum Stahlwerk gebracht"><img src="img/thumbs/eisen-11.jpg" width="360" height="240" loading="lazy" alt="Frachtschiffe auf dem Rhein in der Dämmerung"></a></li>
+      </ul>
+      <p class="credits">Fotos: Alina Schmuch, Videostills</p>
+    </div>
+  </dialog>
+
+  <dialog id="gehirn" aria-labelledby="gehirn-titel">
+    <div class="window">
+      <div class="bar"><button type="button" class="close" aria-label="Fenster schließen">×</button></div>
+      <h2 id="gehirn-titel">Über das Gehirn</h2>
+      <p class="meta">Performative Installation<br>Pavillon ZKM Karlsruhe, 2015</p>
+
+      <p>In der Installation treten ein Neurochirurg, ein Neuropathologe und ein Magier als Performer auf. Sie performen mit Teilen einer Rohrpostanlage und medizinisch-technischen Geräten und tragen Texte aus dem Buch <em>Arbeit und Struktur</em> von Wolfgang Herrndorf vor. Der Autor beschreibt darin sein Leben mit einem bösartigen Gehirntumor und Symptome wie Halluzinationen, Orientierungsverlust und Depersonalisierung.</p>
+
+      <p>Ihre Live-Auftritte werden von dokumentarischen Videos begleitet, die ich während einer Gehirnsektion und einer Gehirnoperation aufgenommen habe. Die Videos und Performances verweben sich mit den rhythmischen Klängen von im Raum eintreffenden Kapseln der Rohrpostanlage, einer summenden DNA-Extraktionsmaschine, klappernden Bällen von Perplexus-Spielen und MRT-Klängen. Es entsteht ein andächtiger, intimer Raum, in dem die Rezipient*innen und Protagonisten in ein fein gewebtes Netz aus Informationen, Sinneseindrücken und Assoziationen eintauchen und Teil einer multiperspektivischen Erzählung über das menschliche Gehirn werden.</p>
+
+      <div class="credits">
+        <p>Konzept und Recherche: Maria Ebbinghaus. Kamera: Maria Ebbinghaus, Robert Hamacher. Schnitt: Maria Ebbinghaus, Patrick Banfield. Displays: Maxim Weirich. Grafik: Jonas Fechner.</p>
+        <p>Text: <em>Arbeit und Struktur</em>, Wolfgang Herrndorf.</p>
+        <p>Mit: Dr. Karsten Geletneky, Neurochirurg. Dr. David Capper, Neuropathologe. Thomas Fraps, Zauberer.</p>
+      </div>
+
+      <ul class="thumbs" aria-label="Abbildungen">
+        <li><a href="img/galerie/gehirn-01.jpg" data-caption="Der Zauberer Thomas Fraps performt einen Zaubertrick, der Gehirnchirurg assistiert. Foto: Robert Hamacher"><img src="img/thumbs/gehirn-01.jpg" width="360" height="240" loading="lazy" alt="Zwei Performer auf einer kleinen Bühne, einer hält ein Kugelspiel"></a></li>
+        <li><a href="img/galerie/gehirn-02.jpg" data-caption="Karsten Geletneky zeichnet den von Wolfgang Herrndorf genau beschriebenen Irrweg durch Berlin-Wedding auf eine Karte. Foto: Robert Hamacher"><img src="img/thumbs/gehirn-02.jpg" width="360" height="240" loading="lazy" alt="Ein Mann zeichnet auf eine große Karte"></a></li>
+        <li><a href="img/galerie/gehirn-03.jpg" data-caption="David Capper trägt Texte aus Arbeit und Struktur von Wolfgang Herrndorf vor. Foto: Robert Hamacher"><img src="img/thumbs/gehirn-03.jpg" width="360" height="240" loading="lazy" alt="Ein Mann liest an einem Mikrofon vor"></a></li>
+        <li><a href="img/galerie/gehirn-04.jpg" data-caption="Videostill: Karsten Geletneky während einer Gehirnoperation mit einem Mikroskop"><img src="img/thumbs/gehirn-04.jpg" width="360" height="240" loading="lazy" alt="Operationsteam mit einem Operationsmikroskop"></a></li>
+        <li><a href="img/galerie/gehirn-05.jpg" data-caption="Videostill: Visualisierung eines Gehirns während einer Gehirnoperation"><img src="img/thumbs/gehirn-05.jpg" width="360" height="240" loading="lazy" alt="Monitor mit Aufnahmen eines Gehirns im Operationssaal"></a></li>
+        <li><a href="img/galerie/gehirn-06.jpg" data-caption="Videostill: Die Rohrpostanlage der Universitätsklinik Heidelberg transportiert Gewebe vom Operationssaal zum Pathologen"><img src="img/thumbs/gehirn-06.jpg" width="360" height="240" loading="lazy" alt="Rohrpostanlage mit gebogenen durchsichtigen Röhren"></a></li>
+        <li><a href="img/galerie/gehirn-07.jpg" data-caption="Videostill: David Capper während einer Gehirnsektion"><img src="img/thumbs/gehirn-07.jpg" width="360" height="240" loading="lazy" alt="Ein Mann bei einer Gehirnsektion"></a></li>
+      </ul>
+      <p class="credits">Fotos: Robert Hamacher, Videostills</p>
+    </div>
+  </dialog>
+
+  <dialog id="jagd" aria-labelledby="jagd-titel">
+    <div class="window">
+      <div class="bar"><button type="button" class="close" aria-label="Fenster schließen">×</button></div>
+      <h2 id="jagd-titel">Jagd</h2>
+      <p class="meta">Treibjagd am 16.11.2013<br>Berghausen<br>Treibergruppe 1<br>12 Treiber, 13 Schützen</p>
+
+      <ul class="thumbs" aria-label="Abbildungen">
+        <li><a href="img/galerie/jagd-01.jpg" data-caption="Plakat zur Treibjagd am 16.11.2013, Berghausen" data-original="img/jagd-plakat.jpg"><img src="img/thumbs/jagd-01.jpg" width="360" height="240" loading="lazy" alt="Plakat: Protokoll der Rufe und Schüsse mit Zeitangaben neben einem Luftbild mit eingezeichneten Wegen"></a></li>
+        <li><a href="img/galerie/jagd-02.jpg" data-caption="Plakat (Ausschnitt)"><img src="img/thumbs/jagd-02.jpg" width="360" height="240" loading="lazy" alt="Schwarzweißes Luftbild eines Waldes mit eingezeichneten Wegen und Zeitangaben"></a></li>
+      </ul>
+    </div>
+  </dialog>
+
+  <!-- Großansicht der Fotos -->
+  <dialog id="viewer" aria-label="Großansicht">
+    <div class="viewer">
+      <div class="bar"><button type="button" class="close" aria-label="Großansicht schließen">×</button></div>
+      <div class="stage"><img id="viewer-image" alt=""></div>
+      <div class="controls">
+        <button type="button" class="prev" aria-label="Voriges Foto">‹</button>
+        <div class="caption" aria-live="polite">
+          <p id="viewer-caption"></p>
+          <p><span id="viewer-count"></span> <a id="viewer-original" target="_blank" rel="noopener" hidden>In voller Größe öffnen</a></p>
+        </div>
+        <button type="button" class="next" aria-label="Nächstes Foto">›</button>
+      </div>
+    </div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
